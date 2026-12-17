@@ -16,7 +16,7 @@ export default function FormGate({ onPass }) {
     const nm = name.trim(), em = email.trim();
     setNameBad(false); setEmailBad(false);
     if (nm.length < 2) { setErr("Please enter your name."); setNameBad(true); return; }
-    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)) { setErr("Please enter a valid email address."); setEmailBad(true); return; }
+    if (!/^[^@\s]+@skill-mine\.com$/i.test(em)) { setErr("Please use your @skill-mine.com email address."); setEmailBad(true); return; }
     setErr(""); setSubmitting(true);
     try {
       saveResponse(nm, em).then(onPass, onPass);

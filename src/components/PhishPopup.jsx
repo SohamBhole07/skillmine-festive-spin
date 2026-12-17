@@ -7,7 +7,7 @@ export default function PhishPopup({ open }) {
         <div className="sm-hack-ic">⚠️</div>
         <div className="sm-sys">&gt; security_alert.exe</div>
         <h2>You’ve Been Phished!</h2>
-        <p>Gotcha! A hacker could have just stolen your login and data, all it took was one tempting click.</p>
+        <p>The gift was fake. The click was real. In a real attack, that's all it takes.</p>
         <span className="sm-safe">✓ Relax, this was a Skillmine security awareness test. No harm done.</span>
         <div className="sm-redir">Redirecting you to learn more…</div>
       </div>
