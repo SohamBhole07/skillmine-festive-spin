@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    { "source": "/", "destination": "/christmas-campaign", "permanent": false }
+  ],
+  "rewrites": [
+    { "source": "/christmas-campaign", "destination": "/index.html" },
+    { "source": "/christmas-campaign/", "destination": "/index.html" }
+  ]
+}
